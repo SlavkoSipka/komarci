@@ -7,6 +7,7 @@ const htmlFiles = [
   'komarnici.html',
   'zavese.html',
   'harmonika-vrata.html',
+  'harmonika-vrata-zvezdara.html',
   'galerija.html',
   'kontakt.html',
   'blog.html',
