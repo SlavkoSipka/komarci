@@ -2,6 +2,7 @@
 <html lang="sr">
   <head>
     <title>Kontakt - KOMOTRAKS | Komarnici, Harmonika Vrata Beograd</title>
+    <link rel="preload" as="image" href="images/trakaste-zavese-cena.webp" fetchpriority="high">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     
@@ -37,43 +38,97 @@
     
     <!-- Structured Data (JSON-LD) for Contact Page -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": "https://www.ugradnja-zavesa-komarnika.com/#business",
+  "name": "KOMOTRAKS",
+  "description": "Ugradnja komarnika, harmonika vrata i zebra i trakastih zavesa po meri u Beogradu. Besplatno merenje.",
+  "url": "https://www.ugradnja-zavesa-komarnika.com/",
+  "telephone": "+381616738181",
+  "email": "komotraks@gmail.com",
+  "image": "https://www.ugradnja-zavesa-komarnika.com/images/komotraks-logotip.png",
+  "logo": "https://www.ugradnja-zavesa-komarnika.com/images/komotraks-logotip.png",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Beograd",
+    "addressRegion": "Beograd",
+    "addressCountry": "RS"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "opens": "08:00",
+    "closes": "20:00"
+  },
+  "areaServed": [
     {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "KOMOTRAKS",
-      "description": "Profesionalna ugradnja komarnika, harmonika vrata i zavesa u Beogradu",
-      "telephone": "+381 61 6738181",
-      "email": "komotraks@gmail.com",
-      "url": "https://www.ugradnja-zavesa-komarnika.com",
-      "image": "https://www.ugradnja-zavesa-komarnika.com/images/komotraks-logotip.png",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Beograd",
-        "addressRegion": "Beograd",
-        "addressCountry": "RS"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 44.787197,
-        "longitude": 20.457273
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "08:00",
-        "closes": "20:00"
-      },
-      "areaServed": [
-        {"@type": "City", "name": "Beograd"},
-        {"@type": "AdministrativeArea", "name": "Novi Beograd"},
-        {"@type": "AdministrativeArea", "name": "Vračar"},
-        {"@type": "AdministrativeArea", "name": "Zvezdara"},
-        {"@type": "AdministrativeArea", "name": "Voždovac"},
-        {"@type": "AdministrativeArea", "name": "Palilula"}
-      ],
-      "priceRange": "€€"
+      "@type": "City",
+      "name": "Beograd"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Zvezdara"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Novi Beograd"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Zemun"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Rakovica"
+    },
+    {
+      "@type": "Place",
+      "name": "Borča"
+    },
+    {
+      "@type": "Place",
+      "name": "Ovča"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Palilula"
+    },
+    {
+      "@type": "Place",
+      "name": "Karaburma"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Vračar"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Voždovac"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Čukarica"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Stari Grad"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Savski Venac"
     }
-    </script>
+  ]
+}
+</script>
     
     <link rel="canonical" href="https://www.ugradnja-zavesa-komarnika.com/kontakt.html">
 
@@ -91,16 +146,12 @@
     <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
     <link rel="stylesheet" href="css/animate.css">
     
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
     <link rel="stylesheet" href="css/magnific-popup.css">
 
     <link rel="stylesheet" href="css/aos.css">
 
     <link rel="stylesheet" href="css/ionicons.min.css">
 
-    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
-    <link rel="stylesheet" href="css/jquery.timepicker.css">
 
     
     <link rel="stylesheet" href="css/flaticon.css">
@@ -402,6 +453,11 @@
         visibility: hidden;
         transition: opacity 0.4s ease, visibility 0s 0.4s;
       }
+          /* Hero slika kao <img> (LCP) */
+      .hero-wrap { position: relative; overflow: hidden; }
+      .hero-wrap > .hero-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; z-index: 0; }
+      .hero-wrap > .overlay { z-index: 1; }
+      .hero-wrap > .container { position: relative; z-index: 2; }
     </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18149283485"></script>
@@ -416,7 +472,7 @@
 
   <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar" style="background-color: #1a1a1a !important;">
     <div class="container">
-      <a class="navbar-brand" href="index.html">
+      <a class="navbar-brand" href="/">
         <img src="images/komotraks-logotip.png" width="500" height="200" alt="KOMOTRAKS Logo" style="height: 70px; width: auto;">
       </a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
@@ -425,7 +481,7 @@
 
       <div class="collapse navbar-collapse" id="ftco-nav">
         <ul class="navbar-nav ml-auto">
-          <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+          <li class="nav-item"><a href="/" class="nav-link">Početna</a></li>
           <li class="nav-item dropdown">
             <a href="#" class="nav-link dropdown-toggle" id="uslugeDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
               Usluge
@@ -446,12 +502,13 @@
     <!-- END nav -->
     
     <!-- Hero Section -->
-    <div class="hero-wrap" style="background-image: url('images/trakaste-zavese-cena.webp'); background-position: center; height: 350px; margin-top: 90px;">
+    <div class="hero-wrap" style="height: 350px; margin-top: 90px;">
+      <img class="hero-img" src="images/trakaste-zavese-cena.webp" width="1920" height="864" alt="Kontakt - Komarnici i Harmonika Vrata Beograd" fetchpriority="high" decoding="async">
       <div class="overlay"></div>
       <div class="container">
         <div class="row no-gutters slider-text align-items-center justify-content-center">
           <div class="col-md-8 ftco-animate text-center">
-            <p class="breadcrumbs"><span class="mr-2"><a href="index.html">Početna</a></span> <span>Kontakt</span></p>
+            <p class="breadcrumbs"><span class="mr-2"><a href="/">Početna</a></span> <span>Kontakt</span></p>
             <h1 class="mb-4 bread">Kontakt - Komarnici i Harmonika Vrata Beograd</h1>
             <p>
               <a href="tel:+381616738181" class="btn btn-primary py-3 px-5" style="font-size: 1.2rem;">
@@ -515,7 +572,7 @@
 
               <div style="margin-bottom: 25px;">
                 <h5 style="color: #f8b739; margin-bottom: 10px;"><span class="icon-envelope mr-2"></span>Email</h5>
-                <p style="font-size: 16px;"><a href="mailto:info@komotraks.rs" style="color: #333; text-decoration: none;">info@komotraks.rs</a></p>
+                <p style="font-size: 16px;"><a href="mailto:komotraks@gmail.com" style="color: #333; text-decoration: none;">komotraks@gmail.com</a></p>
               </div>
 
               <div style="margin-bottom: 25px;">
@@ -548,11 +605,11 @@
           </div>
           <div class="col-md-4">
             <div class="ftco-footer-widget mb-4">
-              <h2 class="ftco-heading-2">Najnovije Objave</h2>
+              <p class="h2 ftco-heading-2">Najnovije Objave</p>
               <div class="block-21 mb-4 d-flex">
                 <a class="blog-img mr-4" style="background-image: url('images/Komarnici-cena.webp');"></a>
                 <div class="text">
-                  <h3 class="heading"><a href="#">Komarnici Cena - Kompletna Cena Lista za Beograd</a></h3>
+                  <p class="h3 heading"><a href="#">Komarnici Cena - Kompletna Cena Lista za Beograd</a></p>
                   <div class="meta">
                     <div><a href="#"><span class="icon-calendar"></span> Januar 2026</a></div>
                     <div><a href="#"><span class="icon-person"></span> KOMOTRAKS</a></div>
@@ -563,7 +620,7 @@
               <div class="block-21 mb-4 d-flex">
                 <a class="blog-img mr-4" style="background-image: url('images/trakaste-zavese-cena.webp');"></a>
                 <div class="text">
-                  <h3 class="heading"><a href="#">Trakaste Zavese - Moderne i Praktične za Svaki Dom</a></h3>
+                  <p class="h3 heading"><a href="#">Trakaste Zavese - Moderne i Praktične za Svaki Dom</a></p>
                   <div class="meta">
                     <div><a href="#"><span class="icon-calendar"></span> Januar 2026</a></div>
                     <div><a href="#"><span class="icon-person"></span> KOMOTRAKS</a></div>
@@ -575,9 +632,9 @@
           </div>
           <div class="col-md-2">
              <div class="ftco-footer-widget mb-4 ml-md-4">
-              <h2 class="ftco-heading-2">Linkovi</h2>
+              <p class="h2 ftco-heading-2">Linkovi</p>
               <ul class="list-unstyled">
-                <li><a href="index.html" class="py-2 d-block">Početna</a></li>
+                <li><a href="/" class="py-2 d-block">Početna</a></li>
                 <li><a href="komarnici.html" class="py-2 d-block">Komarnici</a></li>
                 <li><a href="harmonika-vrata.html" class="py-2 d-block">Harmonika Vrata</a></li>
                 <li><a href="zavese.html" class="py-2 d-block">Zavese</a></li>
@@ -589,7 +646,7 @@
           </div>
           <div class="col-md-3">
             <div class="ftco-footer-widget mb-4">
-            	<h2 class="ftco-heading-2">Kontakt Informacije</h2>
+            	<p class="h2 ftco-heading-2">Kontakt Informacije</p>
             	<div class="block-23 mb-3">
 	              <ul>
 	                <li><span class="icon icon-map-marker"></span><span class="text">Beograd - Zvezdara, Palilula, Karaburma, Voždovac</span></li>
@@ -605,7 +662,7 @@
           <div class="col-md-12 text-center">
 
             <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> KOMOTRAKS - Sva prava zadržana | Komarnici Beograd, Harmonika Vrata, Zebra Zavese</p>
-            <p class="mt-2"><small>Sajt napravio <a href="autor.html" style="color: #f8b739; text-decoration: none;">AiSajt.com</a></small></p>
+            <p class="mt-2"><small>Sajt napravio <a href="https://aisajt.com" rel="nofollow noopener" target="_blank" style="color: #f8b739; text-decoration: none;">AiSajt.com</a></small></p>
           </div>
         </div>
       </div>
@@ -626,15 +683,10 @@
   <script src="js/jquery.easing.1.3.js" defer></script>
   <script src="js/jquery.waypoints.min.js" defer></script>
   <script src="js/jquery.stellar.min.js" defer></script>
-  <script src="js/owl.carousel.min.js" defer></script>
   <script src="js/jquery.magnific-popup.min.js" defer></script>
   <script src="js/aos.js" defer></script>
   <script src="js/jquery.animatenumber.min.js" defer></script>
-  <script src="js/bootstrap-datepicker.js" defer></script>
-  <script src="js/jquery.timepicker.min.js" defer></script>
   <script src="js/scrollax.min.js" defer></script>
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
-  <script src="js/google-map.js" defer></script>
   <script src="js/main.js" defer></script>
   
   <!-- EmailJS SDK for contact form -->

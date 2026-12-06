@@ -7,7 +7,7 @@
   <!-- Homepage - Main Authority Page -->
   <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,28 +15,42 @@
   <!-- Pillar Pages - High Priority -->
   <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/komarnici.html</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
+    <loc>https://www.ugradnja-zavesa-komarnika.com/plise-komarnici.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ugradnja-zavesa-komarnika.com/fiksni-komarnici.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/harmonika-vrata.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/harmonika-vrata-zvezdara.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/zavese.html</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,28 +58,21 @@
   <!-- Supporting Pages -->
   <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/galerija.html</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/kontakt.html</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://www.ugradnja-zavesa-komarnika.com/blog.html</loc>
-    <lastmod>2026-03-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
     <loc>https://www.ugradnja-zavesa-komarnika.com/autor.html</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -8,6 +8,8 @@ const htmlFiles = [
   'zavese.html',
   'harmonika-vrata.html',
   'harmonika-vrata-zvezdara.html',
+  'plise-komarnici.html',
+  'fiksni-komarnici.html',
   'galerija.html',
   'kontakt.html',
   'blog.html',
@@ -111,8 +113,7 @@ htmlFiles.forEach(async (file) => {
   <link rel="preload" href="css/bundle.min.css" as="style">
   <link rel="preload" href="js/bundle.min.js" as="script">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="dns-prefetch" href="https://maps.googleapis.com">
-`;
+  `;
     html = html.slice(0, headClosing) + preloads + html.slice(headClosing);
   }
   

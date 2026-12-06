@@ -7,15 +7,11 @@ const cssFiles = [
   'css/animate.css',
   'css/aos.css',
   'css/bootstrap.min.css',
-  'css/bootstrap-datepicker.css',
   'css/flaticon.css',
   'css/icomoon.css',
   'css/ionicons.min.css',
-  'css/jquery.timepicker.css',
   'css/magnific-popup.css',
   'css/open-iconic-bootstrap.min.css',
-  'css/owl.carousel.min.css',
-  'css/owl.theme.default.min.css',
   'css/style.css'
 ];
 
